@@ -16,11 +16,12 @@ public class AutoSendMessageConfig {
 
     private List<MessageEntry> entries = new ArrayList<>();
     private boolean enabled = true;
+    private boolean globalLoop = false; // 全局循环设置
 
     public static class MessageEntry {
-        public String name = "New Message";
+        public String name = "新消息";
         public String content = "";
-        public int interval = 5; // seconds
+        public int interval = 5; // 秒
         public boolean loop = false;
         public boolean enabled = true;
         public boolean isCommand = false;
@@ -47,6 +48,14 @@ public class AutoSendMessageConfig {
 
     public void setEnabled(boolean enabled) {
         this.enabled = enabled;
+    }
+
+    public boolean isGlobalLoop() {
+        return globalLoop;
+    }
+
+    public void setGlobalLoop(boolean globalLoop) {
+        this.globalLoop = globalLoop;
     }
 
     public void addEntry(MessageEntry entry) {

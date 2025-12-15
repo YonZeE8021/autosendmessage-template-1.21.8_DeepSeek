@@ -13,7 +13,7 @@ public class AutoSendMessageClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        // 注册快捷键
+        // 注册快捷键 (M键)
         openGuiKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.autosendmessage.opengui",
                 InputUtil.Type.KEYSYM,
