@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "autosendmessage",
+  "version": "${version}",
+  "name": "AutoSendMessage",
+  "description": "自动发送聊天消息和指令的模组",
+  "authors": [
+    "Yonzee"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/autosendmessage/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.yonzee.autosendmessage.AutoSendMessage"
+    ],
+    "client": [
+      "com.yonzee.autosendmessage.AutoSendMessageClient"
+    ],
+    "fabric-datagen": [
+      "com.yonzee.autosendmessage.AutoSendMessageDataGenerator"
+    ]
+  },
+  "mixins": [
+    "autosendmessage.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
